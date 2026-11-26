@@ -1,6 +1,9 @@
 # Scripting-Project
 Year2 Scripting Project - File Triage
 
+Author: Emilis Kasparavicius, A00026439
+
+
 Before running the program, you may need to change the directory path inside the main() function in Project.py to match the location where you downloaded or saved the project on your computer.
 
 Inside the main() function, locate the line:
